@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="theme-color" content="#2da562">
+  <title>버스링크</title>
+  <link rel="stylesheet" href="./styles/main.css">
+</head>
+<body>
+  <div class="app-container">
+    <!-- Status Bar -->
+    <header class="status-bar">
+      <div class="status-bar__time">1:20 PM</div>
+      <div class="status-bar__indicators">
+        <span class="status-bar__signal">|||</span>
+        <span class="status-bar__wifi">◻</span>
+        <span class="status-bar__battery">🔋</span>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+      <!-- App Title -->
+      <section class="app-header">
+        <h1 class="app-title">버스링크</h1>
+      </section>
+
+      <!-- User Info Section -->
+      <section class="user-info">
+        <div class="user-info__subtitle">홍길동</div>
+        <div class="user-info__bus-number">경기|70바|7908</div>
+      </section>
+
+      <!-- Map Visualization -->
+      <section class="map-container">
+        <div class="map-marker">
+          <svg class="map-marker__pin" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path fill="currentColor" d="M12 2C6.48 2 2 6.48 2 12c0 7 10 13 10 13s10-6 10-13c0-5.52-4.48-10-10-10zm0 15c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5z"/>
+          </svg>
+        </div>
+        <div class="map-background"></div>
+      </section>
+
+      <!-- Large Cards Section -->
+      <section class="cards-large">
+        <!-- Card 1: Vehicle Operation -->
+        <div class="card-large card-large--primary">
+          <div class="card-large__icon">
+            <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="30" cy="70" r="8" fill="#666"/>
+              <circle cx="70" cy="70" r="8" fill="#666"/>
+              <path d="M 20 50 L 25 30 L 75 30 L 80 50 Z" fill="#4a9d6f" stroke="#333" stroke-width="2"/>
+              <path d="M 30 35 L 70 35 L 72 48 L 28 48 Z" fill="#7fbf8f"/>
+            </svg>
+          </div>
+          <h2 class="card-large__title">차량운행</h2>
+          <p class="card-large__description">GPS수신으로<br>출발/도착 등록</p>
+        </div>
+
+        <!-- Card 2: NFC Card -->
+        <div class="card-large card-large--secondary">
+          <div class="card-large__icon">
+            <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+              <rect x="20" y="20" width="60" height="60" fill="#FFD700" stroke="#333" stroke-width="2" rx="5"/>
+              <circle cx="50" cy="50" r="20" fill="none" stroke="#FF6B6B" stroke-width="2"/>
+              <circle cx="50" cy="50" r="14" fill="none" stroke="#FF6B6B" stroke-width="1.5"/>
+              <circle cx="50" cy="50" r="8" fill="none" stroke="#FF6B6B" stroke-width="1"/>
+            </svg>
+          </div>
+          <h2 class="card-large__title">NFC 카드승차</h2>
+          <p class="card-large__description">비접촉 NFC 카드로<br>차량 탑승</p>
+        </div>
+      </section>
+
+      <!-- Small Cards Section -->
+      <section class="cards-small">
+        <!-- Card 1: Announcement -->
+        <div class="card-small">
+          <div class="card-small__icon">
+            <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+              <path d="M 30 40 L 30 70 L 70 70 L 70 40 Z" fill="#E8F0F7" stroke="#5B9FBE" stroke-width="2"/>
+              <path d="M 40 30 L 60 30 L 65 40 L 35 40 Z" fill="#5B9FBE"/>
+              <path d="M 45 50 L 55 50" stroke="#5B9FBE" stroke-width="2" stroke-linecap="round"/>
+              <path d="M 45 60 L 55 60" stroke="#5B9FBE" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h3 class="card-small__title">공지사항</h3>
+        </div>
+
+        <!-- Card 2: Delivery Inquiry -->
+        <div class="card-small">
+          <div class="card-small__icon">
+            <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="50" cy="50" r="30" fill="#FFE5B4" stroke="#FFA500" stroke-width="2"/>
+              <path d="M 50 35 L 60 50 L 50 65 L 40 50 Z" fill="#FFA500"/>
+            </svg>
+          </div>
+          <h3 class="card-small__title">배차조회</h3>
+        </div>
+
+        <!-- Card 3: Earnings Registration -->
+        <div class="card-small">
+          <div class="card-small__icon">
+            <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+              <path d="M 25 70 Q 35 40 50 30 Q 65 40 75 70" fill="#FFB6C1" opacity="0.5"/>
+              <circle cx="45" cy="50" r="8" fill="#FF69B4"/>
+              <circle cx="55" cy="50" r="8" fill="#4169E1"/>
+            </svg>
+          </div>
+          <h3 class="card-small__title">출금등록</h3>
+        </div>
+      </section>
+
+      <!-- Expandable List Section -->
+      <section class="expandable-list">
+        <!-- Item 1 -->
+        <div class="expandable-item">
+          <button class="expandable-item__button" aria-expanded="false">
+            <span class="expandable-item__label">자동등록중</span>
+            <span class="expandable-item__arrow">›</span>
+          </button>
+          <div class="expandable-item__content" hidden>
+            <p class="expandable-item__text">자동등록 상태입니다.</p>
+          </div>
+        </div>
+
+        <!-- Item 2 -->
+        <div class="expandable-item">
+          <button class="expandable-item__button" aria-expanded="false">
+            <span class="expandable-item__label">보험증권</span>
+            <span class="expandable-item__arrow">›</span>
+          </button>
+          <div class="expandable-item__content" hidden>
+            <p class="expandable-item__text">보험증권 정보입니다.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Bottom Navigation -->
+    <nav class="bottom-nav">
+      <button class="bottom-nav__item bottom-nav__item--active">
+        <svg class="bottom-nav__icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="12" cy="8" r="4" fill="currentColor"/>
+          <path d="M 12 14 C 8 14 4 16 4 20 L 20 20 C 20 16 16 14 12 14 Z" fill="currentColor"/>
+        </svg>
+        <span class="bottom-nav__label">마이페이지</span>
+      </button>
+    </nav>
+  </div>
+
+  <script src="./scripts/app.js"></script>
+</body>
+</html>
